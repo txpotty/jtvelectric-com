@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jtvelectric.com/sitemap.xml
